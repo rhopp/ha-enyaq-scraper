@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.4.0
+
+- New **mobile alerts** for matching new Enyaq listings: year ≥
+  `alert_enyaq_min_year` (default 2024), price ≤ `alert_enyaq_max_price`
+  (default 1 050 000 CZK), optional mileage limit.
+- Push is sent through the HA Companion `notify.mobile_app_*` service; each
+  listing alerts once (`listing_alerts` dedupe table). Failed pushes retry on
+  the next scrape.
+- New add-on options: `alert_enabled`, `alert_mobile_service`,
+  `alert_enyaq_min_year`, `alert_enyaq_max_price`, `alert_enyaq_max_mileage`.
+- Default mobile service is set to `notify.mobile_app_pixel_8_pro` (change it
+  in Configuration if your device service differs).
+
 ## 1.3.0
 
 - New **AI chat side panel**: floating bubble bottom-right opens a chat drawer on

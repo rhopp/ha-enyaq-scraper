@@ -1,5 +1,5 @@
 name: Enyaq Scraper
-version: "1.3.0"
+version: "1.4.0"
 slug: enyaq_scraper
 description: EV market monitor (Škoda Enyaq + Tesla Model Y) with a web dashboard
 url: https://github.com/rhopp/enyaqscraper
@@ -19,6 +19,11 @@ options:
   scrape_time: "04:00"
   report_time: "05:30"
   report_interval_days: 3
+  alert_enabled: true
+  alert_mobile_service: "notify.mobile_app_pixel_8_pro"
+  alert_enyaq_min_year: 2024
+  alert_enyaq_max_price: 1050000
+  alert_enyaq_max_mileage: 0
   sauto_enabled: true
   notify_ha: true
   enabled_vehicles: "enyaq,tesla_modely"
@@ -27,6 +32,11 @@ schema:
   scrape_time: str
   report_time: str
   report_interval_days: int
+  alert_enabled: bool
+  alert_mobile_service: str
+  alert_enyaq_min_year: int
+  alert_enyaq_max_price: int
+  alert_enyaq_max_mileage: int
   sauto_enabled: bool
   notify_ha: bool
   enabled_vehicles: str
