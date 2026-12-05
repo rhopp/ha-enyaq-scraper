@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1
+
+- Fix "Internal server error" when opening a report that has a previous report:
+  `previous.items` was resolving to the Python dict `.items` method in Jinja.
+  Reports now show the previous picks' outcome correctly.
+
 ## 1.2.0
 
 - New **Reports** tab with a browsable history of periodic market reports.
