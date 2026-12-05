@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.3.0
+
+- New **AI chat side panel**: floating bubble bottom-right opens a chat drawer on
+  every page, with streamed answers and clickable citations to listings/reports.
+- The assistant uses bounded read-only tools (`search_listings`, `get_listing`,
+  `list_reports`, `get_report`, `market_summary`, `compare_listings`) and never
+  gets raw SQL. Citations are validated server-side.
+- New `chat_model` setting, default **DeepSeek Flash Latest**
+  (`~deepseek/deepseek-flash-latest`), plus `chat_max_tokens` (1200).
+- Chat threads are persisted in `chat_sessions` / `chat_messages`.
+- "Ask about this report/listing" context prefill is planned for 1.3.1.
+
 ## 1.2.1
 
 - Fix "Internal server error" when opening a report that has a previous report:
